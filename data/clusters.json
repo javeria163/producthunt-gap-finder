@@ -1,0 +1,2322 @@
+[
+  {
+    "cluster_id": 107,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Marketing",
+      "Artificial Intelligence",
+      "Developer Tools"
+    ],
+    "sample_products": [
+      "Pitchplant",
+      "Startup Name Spell Checker | Free",
+      "Startup Name Spell Checker | Free"
+    ],
+    "is_gap": true,
+    "x": 4.016904735565186,
+    "y": 0.5769412636756897
+  },
+  {
+    "cluster_id": 0,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Productivity",
+      "E-Commerce",
+      "Windows",
+      "Finance"
+    ],
+    "sample_products": [
+      "MyBrickROI",
+      "BrickPulse",
+      "BrickPulse"
+    ],
+    "is_gap": true,
+    "x": 10.130027198791504,
+    "y": -3.088555097579956
+  },
+  {
+    "cluster_id": 100,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Side Project",
+      "Productivity",
+      "Task Management"
+    ],
+    "sample_products": [
+      "useorca.pt Budgets & Projects Simplified",
+      "SysHub",
+      "SysHub"
+    ],
+    "is_gap": true,
+    "x": 4.916631126403809,
+    "y": -1.2363742351531983
+  },
+  {
+    "cluster_id": 108,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Marketing",
+      "Productivity",
+      "SEO",
+      "Business Intelligence"
+    ],
+    "sample_products": [
+      "ToolNiva",
+      "Truee",
+      "Mavro"
+    ],
+    "is_gap": true,
+    "x": 5.452573490142822,
+    "y": 0.6742853045463562
+  },
+  {
+    "cluster_id": 39,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "News",
+      "Alarms",
+      "Health & Fitness",
+      "Weather"
+    ],
+    "sample_products": [
+      "Batch Alarm Creator",
+      "Batch Alarm Creator",
+      "Batch Alarm Creator"
+    ],
+    "is_gap": true,
+    "x": 1.7934667825698853,
+    "y": -0.05970214493572712
+  },
+  {
+    "cluster_id": 62,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Productivity",
+      "Education",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Shelly",
+      "Amaroad",
+      "Bullion Master"
+    ],
+    "is_gap": true,
+    "x": 5.63725700378418,
+    "y": 2.348901653289795
+  },
+  {
+    "cluster_id": 32,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Movies",
+      "Entertainment",
+      "Android",
+      "Streaming Services"
+    ],
+    "sample_products": [
+      "OTTASIA Mobile",
+      "OTTEngine",
+      "OTTASIA Mobile"
+    ],
+    "is_gap": true,
+    "x": 3.237591600418091,
+    "y": -2.7283830642700195
+  },
+  {
+    "cluster_id": 9,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Artificial Intelligence",
+      "Database",
+      "Developer Tools"
+    ],
+    "sample_products": [
+      "tableArth.ai",
+      "tableArth.ai",
+      "TableTurn"
+    ],
+    "is_gap": true,
+    "x": 6.823722267150879,
+    "y": 0.647095000743866
+  },
+  {
+    "cluster_id": 54,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Calendar",
+      "Education",
+      "Task Management"
+    ],
+    "sample_products": [
+      "studyFlow",
+      "studyFlow",
+      "Jund "
+    ],
+    "is_gap": true,
+    "x": 1.4444837808609008,
+    "y": 0.5637340784072876
+  },
+  {
+    "cluster_id": 59,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Marketing",
+      "Vibe coding",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Enform",
+      "Enform",
+      "Prep Pal"
+    ],
+    "is_gap": true,
+    "x": 1.8721059799194335,
+    "y": 1.4028732299804687
+  },
+  {
+    "cluster_id": 46,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Food & Drink",
+      "Health & Fitness",
+      "Sports",
+      "iOS"
+    ],
+    "sample_products": [
+      "Twin Peaks Menu Price & Calories Finder",
+      "Twin Peaks Menu Price & Calories Finder",
+      "FoodCal"
+    ],
+    "is_gap": true,
+    "x": 2.115701913833618,
+    "y": -3.7112303256988524
+  },
+  {
+    "cluster_id": 81,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Bots",
+      "Artificial Intelligence",
+      "Developer Tools",
+      "Software Engineering"
+    ],
+    "sample_products": [
+      "Edgee Turbo Models",
+      "Edgee Turbo Models",
+      "ACM TRACKER"
+    ],
+    "is_gap": true,
+    "x": 5.24130277633667,
+    "y": 2.0135706186294557
+  },
+  {
+    "cluster_id": 72,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Productivity",
+      "Developer Tools",
+      "E-Commerce"
+    ],
+    "sample_products": [
+      "Nexkit",
+      "All-in-One Utility Tools",
+      "QuokkaPix"
+    ],
+    "is_gap": true,
+    "x": 4.846086692810059,
+    "y": 5.031568813323974
+  },
+  {
+    "cluster_id": 51,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Languages",
+      "Free Games",
+      "Messaging",
+      "Artificial Intelligence",
+      "Games"
+    ],
+    "sample_products": [
+      "Rakkan",
+      "Curio",
+      "Curio"
+    ],
+    "is_gap": true,
+    "x": 2.29048752784729,
+    "y": 2.1356987953186035
+  },
+  {
+    "cluster_id": 69,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Online Learning",
+      "Vercel Day",
+      "Kids & Parenting",
+      "Productivity",
+      "Education"
+    ],
+    "sample_products": [
+      "Studyfite",
+      "Lumi Academy",
+      "GradeHQ \u2014 What do you need on the final?"
+    ],
+    "is_gap": true,
+    "x": 1.77171950340271,
+    "y": 0.9357256293296814
+  },
+  {
+    "cluster_id": 44,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Crypto",
+      "Education",
+      "Games",
+      "Maps"
+    ],
+    "sample_products": [
+      "Djowda Food Freedom Map",
+      "Djowda Food Freedom Map",
+      "Blockchain Botany"
+    ],
+    "is_gap": true,
+    "x": 1.8201027631759643,
+    "y": -4.043686294555664
+  },
+  {
+    "cluster_id": 12,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "Vercel Day",
+      "3D Modeling",
+      "Health & Fitness",
+      "Home"
+    ],
+    "sample_products": [
+      "Archome AI",
+      "DrawMagic",
+      "DecorGPT"
+    ],
+    "is_gap": true,
+    "x": 2.646342134475708,
+    "y": 4.030570936203003
+  },
+  {
+    "cluster_id": 1,
+    "size": 5,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Vibe coding",
+      "Artificial Intelligence",
+      "Website Builder",
+      "Developer Tools"
+    ],
+    "sample_products": [
+      "Fable Design System",
+      "FableWatch",
+      "FableWatch"
+    ],
+    "is_gap": true,
+    "x": 2.771187925338745,
+    "y": 7.224127388000488
+  },
+  {
+    "cluster_id": 86,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Health & Fitness",
+      "Artificial Intelligence",
+      "Apple"
+    ],
+    "sample_products": [
+      "Swift Chronicle",
+      "Zero Pest Solution Pvt. Ltd.",
+      "knibl iOS"
+    ],
+    "is_gap": true,
+    "x": 5.280670881271362,
+    "y": 3.3013466199239097
+  },
+  {
+    "cluster_id": 66,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Mac",
+      "Productivity",
+      "Marketing",
+      "Developer Tools"
+    ],
+    "sample_products": [
+      "brevio",
+      "Finda",
+      "OwnFormatter"
+    ],
+    "is_gap": true,
+    "x": 4.482160011927287,
+    "y": 4.898891766866048
+  },
+  {
+    "cluster_id": 31,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Marketing",
+      "Productivity",
+      "Artificial Intelligence",
+      "Art"
+    ],
+    "sample_products": [
+      "Text Effects AI",
+      "AIMakeTattoo",
+      "Screenshot Text"
+    ],
+    "is_gap": true,
+    "x": 4.064233779907227,
+    "y": 3.3734994729359946
+  },
+  {
+    "cluster_id": 38,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "Vercel Day",
+      "Food & Drink",
+      "Productivity",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "FridgeChef",
+      "Chowy",
+      "LastList"
+    ],
+    "is_gap": true,
+    "x": 2.3017459710439048,
+    "y": -3.3623886505762735
+  },
+  {
+    "cluster_id": 85,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "3D Modeling",
+      "SDK",
+      "Web App"
+    ],
+    "sample_products": [
+      "3D Portfolio \u2014 WebGL Template",
+      "3D Portfolio \u2014 WebGL Template",
+      "Untouch"
+    ],
+    "is_gap": true,
+    "x": 5.616593360900879,
+    "y": 3.106580217679342
+  },
+  {
+    "cluster_id": 22,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Marketing",
+      "Education",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ],
+    "sample_products": [
+      "AuditOS",
+      "Vialerto",
+      "Vialerto"
+    ],
+    "is_gap": true,
+    "x": 4.004536390304565,
+    "y": -2.681575814882914
+  },
+  {
+    "cluster_id": 16,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Marketing",
+      "SEO",
+      "Social Media"
+    ],
+    "sample_products": [
+      "GenerativeSEO",
+      "Kairos",
+      "Elescend Marketing"
+    ],
+    "is_gap": true,
+    "x": 6.5991731484731035,
+    "y": -1.5017122626304626
+  },
+  {
+    "cluster_id": 25,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "Beauty & Fashion",
+      "Vercel Day",
+      "Productivity",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "Since \u2013 Day Counter & Widget",
+      "Diary of the Day",
+      "Diary of the Day"
+    ],
+    "is_gap": true,
+    "x": 1.9477612972259521,
+    "y": -1.440040131409963
+  },
+  {
+    "cluster_id": 92,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Webcam",
+      "Open Source",
+      "Vercel Day",
+      "Productivity",
+      "Calendar"
+    ],
+    "sample_products": [
+      "toolmate \u2014 test anything in your browser",
+      "White Screen Full Screen",
+      "Sideglass"
+    ],
+    "is_gap": true,
+    "x": 5.466575622558594,
+    "y": 3.7636711597442627
+  },
+  {
+    "cluster_id": 79,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Customer Communication",
+      "Productivity",
+      "Accounting",
+      "Freelance"
+    ],
+    "sample_products": [
+      "Graft",
+      "Free Invoice Generator",
+      "Invoxa"
+    ],
+    "is_gap": true,
+    "x": 4.041315992673238,
+    "y": -0.838610957066218
+  },
+  {
+    "cluster_id": 47,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Chrome Extensions",
+      "Productivity",
+      "Social Media",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "BLOKR",
+      "Touch Grass",
+      "BLOKR"
+    ],
+    "is_gap": true,
+    "x": 3.434913754463196,
+    "y": 3.490861654281616
+  },
+  {
+    "cluster_id": 112,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Chrome Extensions",
+      "Web Design",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "OpenAnimus",
+      "OpenThorn",
+      "SiteSee"
+    ],
+    "is_gap": true,
+    "x": 5.620903015136719,
+    "y": 1.5079602599143982
+  },
+  {
+    "cluster_id": 48,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Open Source",
+      "Vercel Day",
+      "Productivity",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "AiPOS AI",
+      "OpesFlux",
+      "AiPOS AI"
+    ],
+    "is_gap": true,
+    "x": 6.008767763773601,
+    "y": 0.26805110772450763
+  },
+  {
+    "cluster_id": 14,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Beauty & Fashion",
+      "Events",
+      "Vercel Day",
+      "SaaS",
+      "Productivity"
+    ],
+    "sample_products": [
+      "amorly.app",
+      "Maitre'd Seats",
+      "Eternamente"
+    ],
+    "is_gap": true,
+    "x": 3.8926236232121787,
+    "y": -3.829814394315084
+  },
+  {
+    "cluster_id": 82,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Graphics & Design",
+      "Marketing",
+      "Productivity",
+      "Design"
+    ],
+    "sample_products": [
+      "PaletteCSS",
+      "App Mockup Studio",
+      "ColorPick Plus"
+    ],
+    "is_gap": true,
+    "x": 5.422654867172241,
+    "y": 4.2847373485565186
+  },
+  {
+    "cluster_id": 52,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Languages",
+      "Online Learning",
+      "Vercel Day",
+      "SaaS",
+      "Productivity"
+    ],
+    "sample_products": [
+      "ChattyLingo \u2014 Learn Language by Speaking",
+      "German Chunks",
+      "MyLingoAcademy"
+    ],
+    "is_gap": true,
+    "x": 2.1806407372156777,
+    "y": 1.8403846621513367
+  },
+  {
+    "cluster_id": 7,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Venture Capital",
+      "Artificial Intelligence",
+      "Accounting",
+      "Fintech"
+    ],
+    "sample_products": [
+      "AI Accounting Software - Numanio",
+      "Percidian AI",
+      "Percidian AI"
+    ],
+    "is_gap": true,
+    "x": 6.43416698773702,
+    "y": -0.04537763508657614
+  },
+  {
+    "cluster_id": 33,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Marketing",
+      "Artificial Intelligence",
+      "Photography"
+    ],
+    "sample_products": [
+      "Repreach",
+      "Repliva",
+      "ReplixCast"
+    ],
+    "is_gap": true,
+    "x": 5.833612600962321,
+    "y": -0.1668305459121863
+  },
+  {
+    "cluster_id": 5,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Business Intelligence",
+      "Development",
+      "Software Engineering"
+    ],
+    "sample_products": [
+      "Treeo",
+      "eComStreet",
+      "eComStreet"
+    ],
+    "is_gap": true,
+    "x": 7.1706961790720625,
+    "y": 0.2223700781663259
+  },
+  {
+    "cluster_id": 53,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "User Experience",
+      "Photography",
+      "Photo & Video"
+    ],
+    "sample_products": [
+      "LensBooth",
+      "LensBooth",
+      "SwipeTidy"
+    ],
+    "is_gap": true,
+    "x": 3.1322257916132608,
+    "y": 4.502485434214274
+  },
+  {
+    "cluster_id": 61,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Amazon",
+      "User Experience",
+      "Fintech"
+    ],
+    "sample_products": [
+      "Gift card",
+      "Gift card",
+      "Qponko"
+    ],
+    "is_gap": true,
+    "x": 5.327725172042847,
+    "y": -2.5286343495051065
+  },
+  {
+    "cluster_id": 77,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "User Experience",
+      "Freelance"
+    ],
+    "sample_products": [
+      "TailgateQuote",
+      "Smart Quote",
+      "Quotely"
+    ],
+    "is_gap": true,
+    "x": 3.9402736822764077,
+    "y": -1.6475770473480225
+  },
+  {
+    "cluster_id": 95,
+    "size": 6,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Productivity",
+      "Health & Fitness",
+      "Task Management",
+      "Analytics",
+      "Health"
+    ],
+    "sample_products": [
+      "The One Pill ",
+      "Exsut",
+      "The One Pill "
+    ],
+    "is_gap": true,
+    "x": 3.611448287963867,
+    "y": -0.1460256539285183
+  },
+  {
+    "cluster_id": 10,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "SaaS",
+      "Marketing",
+      "Business Intelligence"
+    ],
+    "sample_products": [
+      "AIDA",
+      "Quation",
+      "Insights"
+    ],
+    "is_gap": true,
+    "x": 6.716303144182477,
+    "y": 0.25241503545216154
+  },
+  {
+    "cluster_id": 110,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Side Project",
+      "Vibe coding",
+      "Productivity"
+    ],
+    "sample_products": [
+      "whoburnedmore",
+      "ScholarXIV Papers API",
+      "VibeScore"
+    ],
+    "is_gap": true,
+    "x": 6.779578413282122,
+    "y": 2.135016884122576
+  },
+  {
+    "cluster_id": 71,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "News",
+      "Marketing",
+      "Maps"
+    ],
+    "sample_products": [
+      "CrowdCheck \u2014 Simulate the Crowd",
+      "TipsMate - Tip Tracking Platform",
+      "CrowdCheck \u2014 Simulate the Crowd"
+    ],
+    "is_gap": true,
+    "x": 3.6010103906903947,
+    "y": 0.8833399159567696
+  },
+  {
+    "cluster_id": 68,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "Education",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Workbookly",
+      "Workbookly",
+      "Drilo : AI Courses, Quizzes & Flashcards"
+    ],
+    "is_gap": true,
+    "x": 1.6965691362108504,
+    "y": 1.1768382447106498
+  },
+  {
+    "cluster_id": 114,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "SaaS",
+      "Artificial Intelligence",
+      "Tech"
+    ],
+    "sample_products": [
+      "Currai",
+      "Currai",
+      "OpenClaw LLM Proxy"
+    ],
+    "is_gap": true,
+    "x": 6.091217313494001,
+    "y": 2.183605296271188
+  },
+  {
+    "cluster_id": 87,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Education",
+      "Artificial Intelligence",
+      "Career"
+    ],
+    "sample_products": [
+      "Sane Prompts",
+      "Sane Prompts",
+      "Electronic Clam"
+    ],
+    "is_gap": true,
+    "x": 4.750680446624756,
+    "y": 2.6447761740003313
+  },
+  {
+    "cluster_id": 35,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "News",
+      "Entertainment",
+      "Artificial Intelligence",
+      "Sports"
+    ],
+    "sample_products": [
+      "Match of the Day",
+      "Dinamo Notebook",
+      "Bet Latino AI"
+    ],
+    "is_gap": true,
+    "x": 2.512961217335292,
+    "y": -2.1005691289901733
+  },
+  {
+    "cluster_id": 13,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Security",
+      "CRM",
+      "Accounting",
+      "Windows",
+      "Data"
+    ],
+    "sample_products": [
+      "WeFile",
+      "Remo Recover Windows",
+      "ReconFiles"
+    ],
+    "is_gap": true,
+    "x": 1.4440360580171858,
+    "y": 4.148508548736572
+  },
+  {
+    "cluster_id": 45,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Food & Drink",
+      "Health & Fitness",
+      "Tech",
+      "Nutrition"
+    ],
+    "sample_products": [
+      "Food Info",
+      "NutriSnap",
+      "DietView"
+    ],
+    "is_gap": true,
+    "x": 1.966164997645787,
+    "y": -3.8776302678244456
+  },
+  {
+    "cluster_id": 70,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Customer Communication",
+      "Productivity",
+      "Legal"
+    ],
+    "sample_products": [
+      "FreelancerGuard",
+      "FreelancerGuard",
+      "ContractorPro"
+    ],
+    "is_gap": true,
+    "x": 4.335703236716134,
+    "y": -1.1100843123027258
+  },
+  {
+    "cluster_id": 105,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Customer Communication",
+      "Productivity",
+      "Legal"
+    ],
+    "sample_products": [
+      "Zoona AI",
+      "DiscloseKit Checker",
+      "Sarrai: AI customer support"
+    ],
+    "is_gap": true,
+    "x": 5.031886100769043,
+    "y": 1.1606873444148473
+  },
+  {
+    "cluster_id": 75,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "Calendar",
+      "Marketing"
+    ],
+    "sample_products": [
+      "CareConnect by YKO Labs",
+      "Bavro",
+      "QuckBookedAI"
+    ],
+    "is_gap": true,
+    "x": 5.365494183131626,
+    "y": 0.19357337057590485
+  },
+  {
+    "cluster_id": 23,
+    "size": 7,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Travel",
+      "Events",
+      "Vercel Day",
+      "Psychedelics",
+      "Productivity"
+    ],
+    "sample_products": [
+      "Liqoria",
+      "Curated Festivals '26",
+      "Liqoria"
+    ],
+    "is_gap": true,
+    "x": 0.2555245820965086,
+    "y": 0.20755581025566375
+  },
+  {
+    "cluster_id": 65,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Health & Fitness",
+      "Security",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "File Sensei",
+      "LendAFile.com",
+      "forulus"
+    ],
+    "is_gap": true,
+    "x": 4.018132269382477,
+    "y": 4.440814435482025
+  },
+  {
+    "cluster_id": 27,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Free Games",
+      "Vercel Day",
+      "Productivity",
+      "Education",
+      "Puzzle Games"
+    ],
+    "sample_products": [
+      "Street Peekaboo",
+      "Street Peekaboo",
+      "Crossword Generator by FreeWWW"
+    ],
+    "is_gap": true,
+    "x": 1.1899482905864716,
+    "y": -1.546171024441719
+  },
+  {
+    "cluster_id": 55,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "Vercel Day",
+      "Productivity",
+      "Books",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Hypathesis\u2122",
+      "Hypathesis\u2122",
+      "11 Premium Books Collection "
+    ],
+    "is_gap": true,
+    "x": 2.704835891723633,
+    "y": 0.4583631381392479
+  },
+  {
+    "cluster_id": 42,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Free Games",
+      "Vercel Day",
+      "Productivity",
+      "Health & Fitness",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Don't Touch Red: Reflex Rush",
+      "SnapCount",
+      "Mind Racers"
+    ],
+    "is_gap": true,
+    "x": 1.360077440738678,
+    "y": -2.3265033662319183
+  },
+  {
+    "cluster_id": 3,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Artificial Intelligence",
+      "Fintech",
+      "Tech"
+    ],
+    "sample_products": [
+      "prozentrechner",
+      "prozentrechner",
+      "Breedj"
+    ],
+    "is_gap": true,
+    "x": -1.0524933114647865,
+    "y": -0.29529712721705437
+  },
+  {
+    "cluster_id": 97,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Chrome Extensions",
+      "Productivity",
+      "Security"
+    ],
+    "sample_products": [
+      "Trado",
+      "Smart Telecalling CRM - Callyzer",
+      "Motoboy no Lucro "
+    ],
+    "is_gap": true,
+    "x": 5.200902581214905,
+    "y": -0.9309333711862564
+  },
+  {
+    "cluster_id": 36,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Food & Drink",
+      "Artificial Intelligence",
+      "Investing"
+    ],
+    "sample_products": [
+      "Kestrel Index",
+      "MarketAnalyzer Pro",
+      "ClarifyTrade"
+    ],
+    "is_gap": true,
+    "x": 6.058034896850586,
+    "y": -1.9051436483860016
+  },
+  {
+    "cluster_id": 98,
+    "size": 8,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Security",
+      "Artificial Intelligence",
+      "Developer Tools"
+    ],
+    "sample_products": [
+      "GitHits beta 0.9",
+      "GitHits beta 0.9",
+      "CodeReview AI"
+    ],
+    "is_gap": true,
+    "x": 7.110859930515289,
+    "y": 2.1941299736499786
+  },
+  {
+    "cluster_id": 30,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "Vercel Day",
+      "Productivity",
+      "Artificial Intelligence",
+      "Entertainment"
+    ],
+    "sample_products": [
+      "Fatelore",
+      "Vakta",
+      "Flyzy "
+    ],
+    "is_gap": false,
+    "x": 0.554771880308787,
+    "y": -0.5768138998084598
+  },
+  {
+    "cluster_id": 28,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Free Games",
+      "Vercel Day",
+      "Puzzle Games",
+      "Games",
+      "Funny"
+    ],
+    "sample_products": [
+      "\u5b9a\u6642\u9000\u793e\u30bf\u30f3\u30b4",
+      "Royaledle \u2014 Daily Clash Royale guessing",
+      "Looptap"
+    ],
+    "is_gap": false,
+    "x": 0.9696768257353041,
+    "y": -1.8491012387805514
+  },
+  {
+    "cluster_id": 76,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Health & Fitness",
+      "Fitness",
+      "Beauty"
+    ],
+    "sample_products": [
+      "museface",
+      "AI-Powered Smile & Skin Scan With MakeO",
+      "Glassly AI"
+    ],
+    "is_gap": false,
+    "x": 6.178930653466119,
+    "y": 4.2808548079596624
+  },
+  {
+    "cluster_id": 93,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Customer Communication",
+      "Productivity",
+      "Messaging"
+    ],
+    "sample_products": [
+      "Talkie",
+      "NameLess",
+      "LinkChat"
+    ],
+    "is_gap": false,
+    "x": 3.5275904072655573,
+    "y": 1.7423235045539007
+  },
+  {
+    "cluster_id": 41,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Mac",
+      "Productivity",
+      "Chrome Extensions",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "TimeBarX",
+      "TimeBarX",
+      "AquaKeeper"
+    ],
+    "is_gap": false,
+    "x": 2.7298361460367837,
+    "y": -0.9795058767000834
+  },
+  {
+    "cluster_id": 60,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Advertising",
+      "Vercel Day",
+      "Construction",
+      "Productivity",
+      "Crypto"
+    ],
+    "sample_products": [
+      "Addressbox.com",
+      "Addressbox.com",
+      "Kauntech App"
+    ],
+    "is_gap": false,
+    "x": 5.402910444471571,
+    "y": -1.9520640903049045
+  },
+  {
+    "cluster_id": 106,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "SaaS",
+      "Marketing",
+      "Productivity"
+    ],
+    "sample_products": [
+      "Product Lexicon - for product teams",
+      "PitchAgent",
+      "EG SMM"
+    ],
+    "is_gap": false,
+    "x": 4.356884691450331,
+    "y": 0.5997219648626115
+  },
+  {
+    "cluster_id": 90,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "LinkedIn",
+      "Marketing",
+      "Productivity"
+    ],
+    "sample_products": [
+      "LynkTro",
+      "Numox",
+      "CosmosClaw"
+    ],
+    "is_gap": false,
+    "x": 4.386434925927056,
+    "y": 1.122026311026679
+  },
+  {
+    "cluster_id": 34,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Pokemon",
+      "Open Source",
+      "Vercel Day",
+      "Marketing",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "Boxwood Chess",
+      "Candle Options Trainer",
+      "GamingList.gg"
+    ],
+    "is_gap": false,
+    "x": 2.9955997467041016,
+    "y": -2.260025898615519
+  },
+  {
+    "cluster_id": 40,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Education",
+      "Artificial Intelligence",
+      "Task Management"
+    ],
+    "sample_products": [
+      "Cortis: Offline AI Assistant",
+      "Cortis: Offline AI Assistant",
+      "Morse Trail"
+    ],
+    "is_gap": false,
+    "x": 2.2162768840789795,
+    "y": 0.12673811035023796
+  },
+  {
+    "cluster_id": 96,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Monetization",
+      "Marketing",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Monelinks",
+      "Feedico",
+      "legit"
+    ],
+    "is_gap": false,
+    "x": 5.001352892981635,
+    "y": -0.09492689257280694
+  },
+  {
+    "cluster_id": 17,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Chrome Extensions",
+      "Productivity",
+      "Marketing"
+    ],
+    "sample_products": [
+      "OvationAI",
+      "FiveStarPing",
+      "ReviewLenz Customer Review Intelligence"
+    ],
+    "is_gap": false,
+    "x": 7.077073733011882,
+    "y": -1.839746528201633
+  },
+  {
+    "cluster_id": 78,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Food & Drink",
+      "Productivity",
+      "Social Impact"
+    ],
+    "sample_products": [
+      "Khata Tracker",
+      "Buy To Survive",
+      "Trackly"
+    ],
+    "is_gap": false,
+    "x": 4.183571762508816,
+    "y": -2.0252069897121854
+  },
+  {
+    "cluster_id": 24,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Marketing",
+      "Web3",
+      "Crypto",
+      "Payments"
+    ],
+    "sample_products": [
+      "Remitta V2",
+      "Remitta V2",
+      " USDT & USDC Payments Made Simple"
+    ],
+    "is_gap": false,
+    "x": 5.666118621826172,
+    "y": -3.174229515923394
+  },
+  {
+    "cluster_id": 6,
+    "size": 9,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Product Hunt",
+      "Vercel Day",
+      "SaaS",
+      "Productivity",
+      "Education"
+    ],
+    "sample_products": [
+      "RentrIQ.io",
+      "RentrIQ.io",
+      "Nuvly"
+    ],
+    "is_gap": false,
+    "x": 6.82759428024292,
+    "y": -0.5507321887546115
+  },
+  {
+    "cluster_id": 109,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Marketing",
+      "Productivity",
+      "Education"
+    ],
+    "sample_products": [
+      "Ingenosya.com",
+      "Agent IA \u2014 Agents intelligents",
+      "Intrafio"
+    ],
+    "is_gap": false,
+    "x": 5.795239734649658,
+    "y": 0.6158201634883881
+  },
+  {
+    "cluster_id": 91,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "Product Hunt",
+      "Productivity",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "Design, UX/UI, Web & App Development",
+      "Color Vision Labs",
+      "Yu-Ni OS"
+    ],
+    "is_gap": false,
+    "x": 5.744447231292725,
+    "y": 4.065743327140808
+  },
+  {
+    "cluster_id": 26,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "Psychedelics",
+      "Vercel Day",
+      "Health & Fitness",
+      "Quantified Self"
+    ],
+    "sample_products": [
+      "Mood",
+      "Still \u2013 Gentle Journal",
+      "Lantern"
+    ],
+    "is_gap": false,
+    "x": 1.7206013679504395,
+    "y": -0.5664174854755402
+  },
+  {
+    "cluster_id": 15,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Cats",
+      "Health & Fitness",
+      "Messaging"
+    ],
+    "sample_products": [
+      "PawVerse Social",
+      "Velacare",
+      "MLCarex"
+    ],
+    "is_gap": false,
+    "x": 3.617523503303528,
+    "y": -4.10884051322937
+  },
+  {
+    "cluster_id": 99,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Advertising",
+      "SaaS",
+      "Vercel Day",
+      "Marketing",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Flutter Ads",
+      "NeutralSpace",
+      "GPTAdsPilot"
+    ],
+    "is_gap": false,
+    "x": 4.701223516464234,
+    "y": 0.15998860760591924
+  },
+  {
+    "cluster_id": 63,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "Education",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Clarity: AI Thinking Coach",
+      "College Decoded",
+      "ThoughtSapien"
+    ],
+    "is_gap": false,
+    "x": 2.3069185495376585,
+    "y": 0.6628825604915619
+  },
+  {
+    "cluster_id": 102,
+    "size": 10,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Web Design",
+      "Marketing",
+      "Productivity"
+    ],
+    "sample_products": [
+      "RG Forms",
+      "NeerSoft CRM",
+      "CAISSEWEB"
+    ],
+    "is_gap": false,
+    "x": 4.86156268119812,
+    "y": -0.9795534074306488
+  },
+  {
+    "cluster_id": 101,
+    "size": 11,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Construction",
+      "Productivity",
+      "Home"
+    ],
+    "sample_products": [
+      "AllThought",
+      "Startup Prenup Builder",
+      "HeartBeatAgents"
+    ],
+    "is_gap": false,
+    "x": 3.780030857432972,
+    "y": 0.275549134070223
+  },
+  {
+    "cluster_id": 56,
+    "size": 11,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Open Source",
+      "Marketing",
+      "Productivity"
+    ],
+    "sample_products": [
+      "AI Task Manager",
+      "Hello Ezra",
+      "TaskExposed"
+    ],
+    "is_gap": false,
+    "x": 2.8596948493610728,
+    "y": 1.0565620389851658
+  },
+  {
+    "cluster_id": 11,
+    "size": 11,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Online Learning",
+      "Vercel Day",
+      "Marketing",
+      "Productivity",
+      "Social Media"
+    ],
+    "sample_products": [
+      "FeelArt \u2014 Your Art Companion",
+      "Galleryize",
+      "Painters of War"
+    ],
+    "is_gap": false,
+    "x": 2.4335285316814077,
+    "y": 4.613808891989968
+  },
+  {
+    "cluster_id": 4,
+    "size": 11,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Digital Art",
+      "Open Source",
+      "Vercel Day",
+      "Amazon",
+      "Marketing"
+    ],
+    "sample_products": [
+      "USA Uk Gift Card ",
+      " Claim Your Free Gift Card Today!",
+      "Greeting Card and Envelope Card"
+    ],
+    "is_gap": false,
+    "x": 6.607320178638805,
+    "y": -3.074264634739269
+  },
+  {
+    "cluster_id": 57,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Online Learning",
+      "Vercel Day",
+      "SaaS",
+      "Productivity",
+      "Education"
+    ],
+    "sample_products": [
+      "KitnBit",
+      "SIFT",
+      "AI Interview Trainer"
+    ],
+    "is_gap": false,
+    "x": 2.5951326886812844,
+    "y": 1.4293257296085358
+  },
+  {
+    "cluster_id": 67,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Productivity",
+      "Artificial Intelligence",
+      "Web App",
+      "Tech"
+    ],
+    "sample_products": [
+      "MagicToolbelt",
+      "AllConvert \u2014 Free Online File Converter",
+      "AntiUpload"
+    ],
+    "is_gap": false,
+    "x": 4.0704372326533,
+    "y": 4.914906978607178
+  },
+  {
+    "cluster_id": 37,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Education",
+      "Artificial Intelligence",
+      "Investing",
+      "Fundraising"
+    ],
+    "sample_products": [
+      "Empirical F&M Academy | Stock Market",
+      "Empirical F&M Academy | Stock Market",
+      "StockMonitor"
+    ],
+    "is_gap": false,
+    "x": 6.190073529879252,
+    "y": -2.2649711966514587
+  },
+  {
+    "cluster_id": 111,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Web Design",
+      "Vercel Day",
+      "Productivity",
+      "Messaging"
+    ],
+    "sample_products": [
+      "Axdox",
+      "Atlas",
+      "AI Coding Nav"
+    ],
+    "is_gap": false,
+    "x": 5.612296899159749,
+    "y": 1.120488355557124
+  },
+  {
+    "cluster_id": 84,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Languages",
+      "Open Source",
+      "Vercel Day",
+      "SaaS",
+      "Productivity"
+    ],
+    "sample_products": [
+      "NEO BUG FORGE",
+      "VYNDERO",
+      "ZYVV"
+    ],
+    "is_gap": false,
+    "x": 7.218979517618815,
+    "y": 2.704803983370463
+  },
+  {
+    "cluster_id": 74,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Meetings",
+      "Open Source",
+      "Vercel Day",
+      "Languages",
+      "Productivity"
+    ],
+    "sample_products": [
+      "LeftHandy",
+      "Reforge",
+      "Generative UI Starter"
+    ],
+    "is_gap": false,
+    "x": 4.593913992245992,
+    "y": 3.298768083254496
+  },
+  {
+    "cluster_id": 113,
+    "size": 12,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Open Source",
+      "Security",
+      "Web3"
+    ],
+    "sample_products": [
+      "Green Token",
+      "DearClaw",
+      "AIRIS"
+    ],
+    "is_gap": false,
+    "x": 6.005949020385742,
+    "y": 1.2426118354002635
+  },
+  {
+    "cluster_id": 64,
+    "size": 13,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Events",
+      "Vercel Day",
+      "Hiring",
+      "Productivity",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "Momentum Workspace Demo",
+      "FlowGrid Tracking & Planning",
+      "MINT"
+    ],
+    "is_gap": false,
+    "x": 3.5175252510951114,
+    "y": -0.9705499410629272
+  },
+  {
+    "cluster_id": 104,
+    "size": 13,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Advertising",
+      "SaaS",
+      "Vercel Day",
+      "Customer Communication",
+      "Security"
+    ],
+    "sample_products": [
+      "PropelAgent",
+      "AISubHub",
+      "Pommy AI"
+    ],
+    "is_gap": false,
+    "x": 4.927830696105957,
+    "y": 0.6734056151830233
+  },
+  {
+    "cluster_id": 29,
+    "size": 13,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Events",
+      "Productivity",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Madram Milsan AI",
+      "Traveler Architect",
+      "Strike Mission"
+    ],
+    "is_gap": false,
+    "x": 0.903101398394658,
+    "y": -0.19180837674782827
+  },
+  {
+    "cluster_id": 103,
+    "size": 14,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Mac",
+      "Productivity",
+      "Health & Fitness"
+    ],
+    "sample_products": [
+      "clags.in",
+      "Bizosto",
+      "Invven"
+    ],
+    "is_gap": false,
+    "x": 4.520934173039028,
+    "y": -0.6264521947928837
+  },
+  {
+    "cluster_id": 80,
+    "size": 14,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Free Games",
+      "Vercel Day",
+      "Chrome Extensions",
+      "Productivity",
+      "Side Project"
+    ],
+    "sample_products": [
+      "ScreenDot",
+      "ScreenDot",
+      "better canvas extension"
+    ],
+    "is_gap": false,
+    "x": 3.7962244919368198,
+    "y": 2.844207320894514
+  },
+  {
+    "cluster_id": 18,
+    "size": 14,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "Marketing",
+      "Web3"
+    ],
+    "sample_products": [
+      "QR DM",
+      "HALVE",
+      "Cardexio"
+    ],
+    "is_gap": false,
+    "x": 7.350890261786325,
+    "y": -2.554639901433672
+  },
+  {
+    "cluster_id": 58,
+    "size": 15,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Security",
+      "Productivity",
+      "Social Media"
+    ],
+    "sample_products": [
+      "Morph AI",
+      "RAIW",
+      "Editinger AI Background Remover"
+    ],
+    "is_gap": false,
+    "x": 3.463672892252604,
+    "y": 5.122743384043376
+  },
+  {
+    "cluster_id": 20,
+    "size": 15,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Chrome Extensions",
+      "Productivity",
+      "Money"
+    ],
+    "sample_products": [
+      "ClearTube",
+      "ViralOS studio",
+      "Voced"
+    ],
+    "is_gap": false,
+    "x": 2.0311779340108234,
+    "y": 3.0439541816711424
+  },
+  {
+    "cluster_id": 50,
+    "size": 16,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Online Learning",
+      "Vercel Day",
+      "SaaS",
+      "Productivity",
+      "Marketing"
+    ],
+    "sample_products": [
+      "LiteStream Viewer: Instantly",
+      "AnyPDF",
+      "PDFnity"
+    ],
+    "is_gap": false,
+    "x": 4.526429057121277,
+    "y": 5.505288332700729
+  },
+  {
+    "cluster_id": 83,
+    "size": 16,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Chrome Extensions",
+      "Productivity",
+      "Web Design"
+    ],
+    "sample_products": [
+      "Endpoint Canary",
+      "Endpoint Canary",
+      "SiteTrackr"
+    ],
+    "is_gap": false,
+    "x": 6.265472412109375,
+    "y": 2.9559883922338486
+  },
+  {
+    "cluster_id": 21,
+    "size": 16,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Mac",
+      "Productivity",
+      "Messaging"
+    ],
+    "sample_products": [
+      "StarWhisper",
+      "VoxPho \u2014 Voice Memories in Photos",
+      "VoxMove"
+    ],
+    "is_gap": false,
+    "x": 2.7224210500717163,
+    "y": 2.720724105834961
+  },
+  {
+    "cluster_id": 19,
+    "size": 17,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Maker Tools",
+      "Productivity",
+      "Marketing"
+    ],
+    "sample_products": [
+      "Seedance 2.1",
+      "Seedance 2.1",
+      "AI M0V1E"
+    ],
+    "is_gap": false,
+    "x": 2.4243220441481648,
+    "y": 3.5231840470257927
+  },
+  {
+    "cluster_id": 89,
+    "size": 18,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Free Games",
+      "Open Source",
+      "Side Project",
+      "Productivity",
+      "Marketing"
+    ],
+    "sample_products": [
+      "Earniva: Learn, Play & Earn",
+      "penNO",
+      "Nido: Personal Finance & Expenses"
+    ],
+    "is_gap": false,
+    "x": 4.708709663814968,
+    "y": -1.7746624814139471
+  },
+  {
+    "cluster_id": 94,
+    "size": 19,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Chrome Extensions",
+      "Customer Communication",
+      "Marketing",
+      "Productivity"
+    ],
+    "sample_products": [
+      "The Spiel Engine",
+      "QueueTV",
+      "LYQN AI"
+    ],
+    "is_gap": false,
+    "x": 3.8973366586785567,
+    "y": 1.5268608582647223
+  },
+  {
+    "cluster_id": 73,
+    "size": 20,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Lifestyle",
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "Education"
+    ],
+    "sample_products": [
+      "CMDragon Tools",
+      "Fantasma",
+      "ClickTools"
+    ],
+    "is_gap": false,
+    "x": 5.096026062965393,
+    "y": 4.785834860801697
+  },
+  {
+    "cluster_id": 2,
+    "size": 21,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "SaaS",
+      "Vercel Day",
+      "Productivity",
+      "Artificial Intelligence",
+      "Web App"
+    ],
+    "sample_products": [
+      "ResumeWriting.com",
+      "ResumeWriting.com",
+      "ResumeAI India"
+    ],
+    "is_gap": false,
+    "x": 0.03784092800508786,
+    "y": 3.5220602807544528
+  },
+  {
+    "cluster_id": 115,
+    "size": 24,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Vercel Day",
+      "SaaS",
+      "Crypto",
+      "Web3"
+    ],
+    "sample_products": [
+      "KairoRisk",
+      "MCP-India-Stack",
+      "IA Generador neural network library"
+    ],
+    "is_gap": false,
+    "x": 6.167584439118703,
+    "y": 1.8774062146743138
+  },
+  {
+    "cluster_id": 88,
+    "size": 25,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Open Source",
+      "Chrome Extensions",
+      "Free Games",
+      "Productivity",
+      "Education"
+    ],
+    "sample_products": [
+      "ChappieAI",
+      "DevRoulette",
+      "claude-f-me"
+    ],
+    "is_gap": false,
+    "x": 4.652292003631592,
+    "y": 1.9911104202270509
+  },
+  {
+    "cluster_id": 49,
+    "size": 26,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Productivity",
+      "Crypto",
+      "Marketing",
+      "SEO",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "FlexiAuto",
+      "Tok Expert - TTS Partner & POD SaaS",
+      "1Match"
+    ],
+    "is_gap": false,
+    "x": 5.8863142637106085,
+    "y": -0.6817913353443146
+  },
+  {
+    "cluster_id": 43,
+    "size": 26,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Vercel Day",
+      "Productivity",
+      "Health & Fitness",
+      "Web3",
+      "Artificial Intelligence"
+    ],
+    "sample_products": [
+      "Wellness: Energy Audit & Restoration Map",
+      "PeakRoutine",
+      "PeakRoutine"
+    ],
+    "is_gap": false,
+    "x": 1.8788796067237854,
+    "y": -2.4862708770311794
+  },
+  {
+    "cluster_id": 8,
+    "size": 26,
+    "avg_votes": 0.0,
+    "top_topics": [
+      "Maker Tools",
+      "Productivity",
+      "Education",
+      "Artificial Intelligence",
+      "Developer Tools"
+    ],
+    "sample_products": [
+      "Snowball Dividends",
+      "All in One Free Travel Calculators",
+      "Moving Cost Calculator"
+    ],
+    "is_gap": false,
+    "x": 4.617785380436824,
+    "y": -3.722751397352952
+  }
+]
